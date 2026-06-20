@@ -125,7 +125,7 @@ All visualizations are available in the `images/` directory.
 Watch the project demonstration here:
 
 ```text
-[Insert YouTube Link]
+https://youtu.be/ZBINhokDbuE
 ```
 
 ---
